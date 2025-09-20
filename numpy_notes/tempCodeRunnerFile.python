@@ -1,0 +1,91 @@
+import numpy as np
+
+arr = np.array([1,2,3,4])
+# print(arr)
+
+# print(np.zeros((3,4),dtype=int))
+
+# print(np.full((2,3),5))
+
+# print(np.arange(10).reshape(2,5))
+
+# creating identity matrix
+
+# print(np.eye(4))
+
+# print(arr.size)
+# print(arr.ndim)
+# print(arr.shape)
+# print(arr.dtype)
+
+# data type conversion
+# nums = np.array([3.4,5.6,6.7,6.3])
+# print(nums.dtype)
+# print(nums.astype(int))
+
+# mathemarical operarions in numpy
+
+# a1 = np.array([34,56,21])
+# print(a1+2)
+# print(a1-2)
+# print(a1*2)
+# print(a1**2)
+# print(a1%2)
+# print(a1/2)
+
+# Aggregation fuction 
+
+# arr = np.array([1,23,4,34,32,11])
+# print(np.sum(arr))
+# print(np.max(arr))
+# print(np.min(arr))
+# print(np.mean(arr))
+# print(np.std(arr)) 
+# print(np.var(arr))
+
+# indexing and slicing 
+
+# for 1d array 
+# n1 = np.array([2,3,5,12,4])
+# print(n1[0]) # indexing 
+# print(n1[1:3:1])
+
+# for 2d array
+# n2 = np.array([[1,2,3],[9,4,3]])
+# print(n2[0][2])
+# print(n2[0:4])
+
+
+# fancy indexing --> 
+# n1 = np.array([2,3,5,12,4])
+# print(n1[[0,2,4]])
+
+# boolean masking 
+# n1 = np.array([2,3,5,12,4])
+# print(n1[n1<3])
+
+# Reshaping and manipulating arrays 
+
+# n1 = np.array([2,3,5,12,4,6])
+# n1_reshape=n1.reshape(2,3)
+# print(n1_reshape)
+
+# flattening array ---> raval() & flatten() ---> ndarray to 1d array
+ # array.raval()---> returns view 
+ # array.flatten()---> returns copy
+
+m1 = np.array([[2,3,4],[4,7,5]])
+
+# print(m1.flatten())
+# print('*'*100)
+# print(m1)
+# print('*'*100)
+# print(m1.ravel())
+# print('*'*100)
+# print(m1)
+
+# manipulation 
+
+n1 = np.array([2,3,5,12,4,6])
+n3=np.insert(n1,5,39,1)
+print(n3)
